@@ -4,18 +4,16 @@ conflict_resolvers:
     directories:
       - /pkg
 
-merge_queue:
-  mode: serial
-
 scopes:
   source:
     files:
       frontend:
         include:
           - frontend/**
-  barrier_files:
-    include:
-      - global/**
+          - global/**
+    barrier_files:
+      include:
+        - '**/*'
 
 queue_rules:
   - name: vm2 barrier root 1001
